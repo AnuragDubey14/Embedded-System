@@ -395,15 +395,3 @@ In real industrial systems:
 * 20% = wrong API usage
 
 ---
-
-# 🚀 If you want next level
-
-I can help you with:
-
-* 🔥 full Modbus RTU driver architecture (production grade)
-* 📊 decoding floats/int32 from PLC registers
-* 🔧 RS-485 wiring + termination troubleshooting
-* 🧪 building a Modbus scanner tool in C
-* ⚡ performance tuning for noisy industrial lines
-
-Just tell 👍
